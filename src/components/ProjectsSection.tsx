@@ -8,6 +8,7 @@ interface Project {
   category: string;
   description: string;
   githubUrl: string;
+  liveUrl: string;
   tech: string[];
   metrics: { label: string; value: string }[];
 }
@@ -15,97 +16,77 @@ interface Project {
 const projects: Project[] = [
   {
     number: '01',
-    title: 'PolicyGuard AI',
-    category: 'AI / LEGAL-TECH PLATFORM',
+    title: 'RepairSetu',
+    category: 'FULL STACK / MARKETPLACE',
     description:
-      'AI-powered platform engineered for automated privacy policy analysis and legal contract auditing across web, desktop, and mobile. Implements NLP extraction, real-time risk alert detection, and generative risk score intelligence.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'React.js',
-      'React Native',
-      'Electron.js',
-      'Node.js',
-      'Express.js',
-      'MongoDB Atlas',
-      'OpenAI API',
-      'Prompt Eng',
-      'NLP',
-      'Docker',
-      'JWT',
-    ],
+      'A full-stack web platform connecting users with nearby mobile repair shops. Customers can submit and track repair requests while role-based dashboards serve customers, shop owners, and admins to manage workflows end-to-end.',
+    githubUrl: 'https://github.com/jatavajay/RepairSetu',
+    liveUrl: 'https://repairsetu.vercel.app/',
+    tech: ['React', 'Flask', 'Python', 'MySQL', 'SQLAlchemy', 'JWT', 'REST APIs', 'Pytest', 'CSS'],
     metrics: [
-      { label: 'PLATFORMS', value: 'Web, Mobile, Desktop' },
-      { label: 'ENGINE', value: 'OpenAI NLP / GPT' },
-      { label: 'PIPELINE', value: 'Automated Scoring' },
+      { label: 'ROLES', value: 'Customer / Owner / Admin' },
+      { label: 'AUTH', value: 'JWT Role-Based' },
+      { label: 'DEPLOYED', value: 'Vercel' },
     ],
   },
   {
     number: '02',
-    title: 'Software Release Risk Heatmap',
-    category: 'MACHINE LEARNING / DEV PLATFORM',
+    title: 'JobHunt',
+    category: 'FULL STACK / JOB PLATFORM',
     description:
-      'Full-stack predictive release management platform utilizing Machine Learning. Implements a trained Random Forest classifier to categorize release stability from Low to Critical risk, rendered over a live interactive team heatmap.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'React.js',
-      'TypeScript',
-      'Python',
-      'FastAPI',
-      'scikit-learn',
-      'PostgreSQL',
-      'Tailwind CSS',
-      'REST APIs',
-      'JWT',
-    ],
+      'A job aggregator platform with built-in CV analysis that helps job seekers discover relevant positions matched to their skills and experience. Combines a Node.js backend with a Python-powered CV parsing engine.',
+    githubUrl: 'https://github.com/jatavajay',
+    liveUrl: 'https://jobhunt-d5l9.onrender.com/',
+    tech: ['Node.js', 'Python', 'React', 'Railway'],
     metrics: [
-      { label: 'MODEL', value: 'Random Forest' },
-      { label: 'ACCURACY', value: 'High Precision' },
-      { label: 'DASHBOARD', value: 'Live Risk Heatmap' },
+      { label: 'FEATURE', value: 'CV Analysis' },
+      { label: 'BACKEND', value: 'Node.js + Python' },
+      { label: 'DEPLOYED', value: 'Render' },
     ],
   },
   {
     number: '03',
-    title: 'Multi-Tenant SaaS Platform',
-    category: 'CLOUD / DISTRIBUTED SYSTEM',
+    title: 'EventHub',
+    category: 'FULL STACK / EVENT MANAGEMENT',
     description:
-      'Enterprise-grade multi-tenant platform built for unified management of teams, projects, and execution lifecycles. Architected with strict tenant data isolation, granular Role-Based Access Control (RBAC), and containerized deployments.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'Node.js',
-      'Express.js',
-      'PostgreSQL',
-      'React',
-      'Docker',
-      'JWT',
-      'RBAC',
-      'REST APIs',
-    ],
+      'A platform for discovering and managing events. Users can browse, create, and join events with a clean MERN stack architecture powering the entire lifecycle from creation to participation.',
+    githubUrl: 'https://github.com/rdxhacnikhil/project',
+    liveUrl: 'https://eventhub-0okf.onrender.com/',
+    tech: ['React', 'Node.js', 'MongoDB', 'Express'],
     metrics: [
-      { label: 'ARCHITECTURE', value: 'Multi-Tenant' },
-      { label: 'SECURITY', value: 'RBAC Isolation' },
-      { label: 'CONTAINERS', value: 'Docker Compose' },
+      { label: 'STACK', value: 'MERN' },
+      { label: 'DATABASE', value: 'MongoDB' },
+      { label: 'DEPLOYED', value: 'Render' },
     ],
   },
   {
     number: '04',
-    title: 'Payment Gateway with Hosted Checkout',
-    category: 'FINTECH / PAYMENT SYSTEMS',
+    title: 'Logic Evaluator',
+    category: 'TOOL / DISCRETE MATHEMATICS',
     description:
-      'End-to-end hosted payment gateway infrastructure supporting seamless merchant order generation, multi-currency processing, and secure consumer checkout via UPI and Cards with webhook transaction verification.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'Node.js',
-      'Spring Boot',
-      'PostgreSQL',
-      'React',
-      'Docker',
-      'REST APIs',
-      'UPI / Card Integrations',
-    ],
+      'An interactive tool for evaluating logical expressions with support for AND, OR, NOT, and XOR operators. Generates truth tables dynamically and provides step-by-step evaluation for any boolean formula.',
+    githubUrl: 'https://github.com/jatavajay',
+    liveUrl: 'https://logic-evaluator-1.onrender.com/',
+    tech: ['HTML', 'CSS', 'JavaScript', 'Python'],
     metrics: [
-      { label: 'PROTOCOLS', value: 'UPI & Cards' },
-      { label: 'BACKEND', value: 'Spring Boot + Node' },
-      { label: 'DATABASE', value: 'ACID PostgreSQL' },
+      { label: 'OPERATORS', value: 'AND / OR / NOT / XOR' },
+      { label: 'OUTPUT', value: 'Truth Tables' },
+      { label: 'DEPLOYED', value: 'Render' },
+    ],
+  },
+  {
+    number: '05',
+    title: 'Matrix Operations',
+    category: 'TOOL / LINEAR ALGEBRA',
+    description:
+      'An interactive matrix calculator that performs addition, multiplication, transpose, and determinant calculation. Built as a pure frontend utility with real-time computation and clean visual output.',
+    githubUrl: 'https://github.com/jatavajay',
+    liveUrl: '#',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    metrics: [
+      { label: 'OPERATIONS', value: 'Add / Multiply / Det' },
+      { label: 'INTERFACE', value: 'Real-Time Compute' },
+      { label: 'TYPE', value: 'Pure Frontend' },
     ],
   },
 ];
@@ -264,16 +245,30 @@ export const ProjectsSection: React.FC = () => {
                       ))}
                     </div>
 
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center space-x-3 px-6 py-3.5 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.1)]"
-                      style={{ fontFamily: "'Montserrat', sans-serif" }}
-                    >
-                      <span>VIEW ON GITHUB</span>
-                      <span className="text-xs">↗</span>
-                    </a>
+                    <div className="flex gap-3">
+                      {project.liveUrl !== '#' && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex-1 inline-flex items-center justify-center space-x-2 px-4 py-3.5 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300"
+                          style={{ fontFamily: "'Montserrat', sans-serif" }}
+                        >
+                          <span>LIVE DEMO</span>
+                          <span className="text-xs">↗</span>
+                        </a>
+                      )}
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 inline-flex items-center justify-center space-x-2 px-4 py-3.5 border border-[#8C6D4F]/60 bg-[#16120E] hover:border-[#8C6D4F] text-[#A8988B] hover:text-[#EAD8C7] text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300"
+                        style={{ fontFamily: "'Montserrat', sans-serif" }}
+                      >
+                        <span>GITHUB</span>
+                        <span className="text-xs">↗</span>
+                      </a>
+                    </div>
                   </div>
 
                 </div>

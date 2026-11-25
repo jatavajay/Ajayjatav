@@ -3,6 +3,7 @@ import { HeroSection } from './components/HeroSection';
 import { AboutSection } from './components/AboutSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { SkillsSection } from './components/SkillsSection';
+import { CertificatesSection } from './components/CertificatesSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { ContactSection } from './components/ContactSection';
 
@@ -13,6 +14,7 @@ function App() {
       <AboutSection />
       <ProjectsSection />
       <SkillsSection />
+      <CertificatesSection />
       <ExperienceSection />
       <ContactSection />
     </div>

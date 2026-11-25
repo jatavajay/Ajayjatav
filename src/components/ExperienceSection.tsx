@@ -13,38 +13,31 @@ interface RouteStop {
 const journey: RouteStop[] = [
   {
     id: '01',
-    year: 'MAY - JUN 2026',
-    title: 'FULL STACK & MOBILE INTERN',
-    organization: 'TECHNICAL HUB PVT LTD',
-    description: 'Engineered cross-platform mobile and responsive web applications utilizing React Native and modern full-stack workflows.',
+    year: '2022 - PRESENT',
+    title: 'B.TECH IN COMPUTER SCIENCE',
+    organization: 'SITARE UNIVERSITY',
+    description: 'Building a strong foundation in full-stack development, algorithms, and software engineering. Consistently shipping real-world projects across web and backend domains.',
   },
   {
     id: '02',
-    year: '2026 MILESTONE',
-    title: 'TOP 100 NATIONAL TEAM',
-    organization: 'MYNTRA WEFORSHE HACKERRAMP',
-    description: 'Ranked among the Top 100 nationwide teams while maintaining Department Topper status (9.07 CGPA) in Data Science.',
+    year: '2025',
+    title: 'FULL STACK WEB DEVELOPMENT',
+    organization: 'OUTSKILL PROGRAM',
+    description: 'Completed intensive training in modern full-stack architecture — covering React, Node.js, REST APIs, and deployment workflows.',
   },
   {
     id: '03',
-    year: 'MAY - JUN 2025',
-    title: 'FULL STACK TRAINEE',
-    organization: 'TECHNICAL HUB PVT LTD',
-    description: 'Trained in modern full-stack architecture, developing and deploying end-to-end interactive responsive web platforms.',
+    year: '2025',
+    title: 'AI & PROMPT ENGINEERING',
+    organization: 'GENERATIVE AI + GITHUB COPILOT',
+    description: 'Completed back-to-back certifications in Generative AI fundamentals and prompt engineering with GitHub Copilot for AI-assisted development.',
   },
   {
     id: '04',
-    year: '2023 - 2027',
-    title: 'B.TECH IN DATA SCIENCE',
-    organization: 'ADITYA COLLEGE OF ENGINEERING',
-    description: 'Specializing in Machine Learning and System Design. Solved 1200+ algorithm challenges across LeetCode, CodeChef, and GeeksforGeeks.',
-  },
-  {
-    id: '05',
-    year: '2021 - 2023',
-    title: 'HIGHER SECONDARY (MPC)',
-    organization: 'SRI CHAITANYA JUNIOR COLLEGE',
-    description: 'Completed specialized coursework in Mathematics, Physics, and Chemistry with 90.60% aggregate excellence.',
+    year: '2024',
+    title: 'CORE CS FOUNDATIONS',
+    organization: 'PYTHON PROGRAMMING + SQL FUNDAMENTALS',
+    description: 'Strengthened backend and data skills through certified training in Python and SQL — forming the technical base for all subsequent projects.',
   },
 ];
 
@@ -81,7 +74,7 @@ export const ExperienceSection: React.FC = () => {
             className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            04 / EXPERIENCE
+            04 / EDUCATION
           </span>
           <div className="w-20 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
         </motion.div>
@@ -99,10 +92,10 @@ export const ExperienceSection: React.FC = () => {
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
           >
             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
-              EXPERIENCE &amp;
+              EDUCATION &amp;
             </span>
             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-              MILESTONES.
+              LEARNING PATH.
             </span>
           </h2>
         </motion.div>

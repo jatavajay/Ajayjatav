@@ -36,7 +36,7 @@ export const ContactSection: React.FC = () => {
                   className="text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
-                  05 / CONTACT
+                  06 / CONTACT
                 </span>
                 <div className="w-16 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
               </motion.div>
@@ -66,8 +66,38 @@ export const ContactSection: React.FC = () => {
                 className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-relaxed max-w-md"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                Have an ambitious system to architect, an engineering opportunity, or a collaborative inquiry? Send a direct dispatch below.
+                Have a project to build, an internship opportunity, or just want to connect? Send a message below or reach out on any of the socials.
               </p>
+
+              {/* Contact Details */}
+              <div className="mt-8 space-y-3" style={{ fontFamily: "'Montserrat', sans-serif" }}>
+                <a
+                  href="mailto:jatavajay09@gmail.com"
+                  className="flex items-center space-x-3 text-[11px] tracking-[0.18em] text-[#A8988B] hover:text-[#D4AF37] transition-colors group"
+                >
+                  <span className="font-mono text-[#D4AF37]/60 group-hover:text-[#D4AF37] transition-colors">✉</span>
+                  <span>jatavajay09@gmail.com</span>
+                </a>
+              </div>
+
+              {/* Social Links */}
+              <div className="mt-6 flex items-center gap-4">
+                {[
+                  { label: 'GITHUB', href: 'https://github.com/jatavajay' },
+                  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/ajay-jatav-b15428207' },
+                  { label: 'TWITTER', href: 'https://x.com/ajay_jatav12876' },
+                ].map((s) => (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 text-center text-[10px] font-mono tracking-[0.2em] px-3 py-2 border border-[#8C6D4F]/40 text-[#8C6D4F] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-all duration-300"
+                  >
+                    {s.label}
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -167,10 +197,10 @@ export const ContactSection: React.FC = () => {
         {/* System Footer Line */}
         <div className="pt-16 mt-16 border-t border-[#8C6D4F]/15 flex flex-col sm:flex-row items-center justify-between text-center sm:text-left gap-4">
           <span className="text-[10px] font-mono tracking-widest text-[#8C6D4F] uppercase">
-            PORTFOLIO // EDITION 2026
+            AJAY JATAV // PORTFOLIO {new Date().getFullYear()}
           </span>
           <span className="text-[10px] font-mono text-[#8C6D4F]">
-            © {new Date().getFullYear()} • ENGINEERED WITH PRECISION
+            © {new Date().getFullYear()} AJAY JATAV • BUILT WITH PURPOSE
           </span>
         </div>
 

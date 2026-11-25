@@ -4,36 +4,36 @@ import type { Variants } from 'framer-motion';
 
 const bentoCategories = [
   {
-    title: 'FRONTEND ARCHITECTURE',
+    title: 'PROGRAMMING LANGUAGES',
     badge: 'CORE PILLAR',
-    items: ['React.js', 'React Native', 'Tailwind CSS', 'Electron.js'],
-    description: 'Specialized in building high-performance client applications, custom component libraries, and immersive desktop/mobile interfaces.',
+    items: ['Python', 'JavaScript', 'Java', 'SQL'],
+    description: 'Comfortable across scripting, object-oriented, and query languages. Python for backend and automation, JavaScript for the web, Java for DSA, SQL for data.',
+    stat: '4 LANGUAGES',
+    colSpan: 'lg:col-span-5',
+  },
+  {
+    title: 'WEB TECHNOLOGIES',
+    badge: 'FULL STACK',
+    items: ['HTML5', 'CSS3', 'React', 'Node.js', 'Flask', 'REST APIs'],
+    description: 'Building end-to-end web applications — from responsive React frontends to Node.js and Flask backends with clean REST API design.',
     stat: '100% RESPONSIVE',
     colSpan: 'lg:col-span-7',
   },
   {
-    title: 'DISTRIBUTED BACKEND',
-    badge: 'HIGH CONCURRENCY',
-    items: ['Node.js', 'Express.js', 'Spring Boot', 'Docker', 'Redis'],
-    description: 'Engineered RESTful APIs, JWT role-based access control, caching layers, and multi-tenant SaaS backend isolation.',
-    stat: '< 40ms LATENCY',
-    colSpan: 'lg:col-span-5',
-  },
-  {
-    title: 'DATA PLATFORMS',
+    title: 'DATABASES & STORAGE',
     badge: 'PERSISTENCE',
-    items: ['MongoDB Atlas', 'PostgreSQL', 'MySQL'],
-    description: 'Designing resilient relational and document schemas with optimized indexing and transaction isolation.',
-    stat: 'ACID & NOSQL',
-    colSpan: 'lg:col-span-5',
+    items: ['MySQL', 'MongoDB', 'SQLAlchemy'],
+    description: 'Working with relational and document databases — schema design, querying, and ORM-based data modelling in production projects.',
+    stat: 'SQL & NOSQL',
+    colSpan: 'lg:col-span-7',
   },
   {
-    title: 'ALGORITHMS & MACHINE LEARNING',
-    badge: 'INTELLIGENCE',
-    items: ['C++', 'Python', 'Java', 'scikit-learn', 'OpenAI API'],
-    description: '1200+ algorithm problems solved. Applied Random Forest classifiers for real-time risk heatmaps and NLP policy analyzers.',
-    stat: '1200+ SOLVED',
-    colSpan: 'lg:col-span-7',
+    title: 'TOOLS & PLATFORMS',
+    badge: 'ECOSYSTEM',
+    items: ['Git', 'Linux', 'VS Code', 'Railway', 'Render', 'Vercel', 'JWT'],
+    description: 'Version control, deployment pipelines, and dev tooling. All projects are shipped and hosted using modern cloud platforms.',
+    stat: 'DEPLOYED & LIVE',
+    colSpan: 'lg:col-span-5',
   },
 ];
 
@@ -105,10 +105,10 @@ export const SkillsSection: React.FC = () => {
             style={{ fontFamily: "'Bebas Neue', sans-serif" }}
           >
             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#D5CBC0] to-[#605448] drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
-              ARCHITECTURAL MASTERY.
+              SKILLS &amp; TOOLS.
             </span>
             <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#C99E5D] to-[#543B1A] drop-shadow-[0_8px_25px_rgba(201,158,93,0.35)]">
-              PRECISION APPLIED.
+              BUILT TO SHIP.
             </span>
           </h2>
         </motion.div>
