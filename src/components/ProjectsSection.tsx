@@ -35,7 +35,7 @@ const projects: Project[] = [
     category: 'FULL STACK / JOB PLATFORM',
     description:
       'A job aggregator platform with built-in CV analysis that helps job seekers discover relevant positions matched to their skills and experience. Combines a Node.js backend with a Python-powered CV parsing engine.',
-    githubUrl: 'https://github.com/jatavajay',
+    githubUrl: 'https://github.com/jatavajay/JobHunt',
     liveUrl: 'https://jobhunt-d5l9.onrender.com/',
     tech: ['Node.js', 'Python', 'React', 'Railway'],
     metrics: [
@@ -50,7 +50,7 @@ const projects: Project[] = [
     category: 'FULL STACK / EVENT MANAGEMENT',
     description:
       'A platform for discovering and managing events. Users can browse, create, and join events with a clean MERN stack architecture powering the entire lifecycle from creation to participation.',
-    githubUrl: 'https://github.com/rdxhacnikhil/project',
+    githubUrl: 'https://github.com/Himanshu-86/EventHub',
     liveUrl: 'https://eventhub-0okf.onrender.com/',
     tech: ['React', 'Node.js', 'MongoDB', 'Express'],
     metrics: [
@@ -61,32 +61,47 @@ const projects: Project[] = [
   },
   {
     number: '04',
-    title: 'Logic Evaluator',
-    category: 'TOOL / DISCRETE MATHEMATICS',
+    title: 'Speek Interpreter',
+    category: 'SYSTEMS / COMPILER DESIGN',
     description:
-      'An interactive tool for evaluating logical expressions with support for AND, OR, NOT, and XOR operators. Generates truth tables dynamically and provides step-by-step evaluation for any boolean formula.',
+      'A Java-based interpreter for a natural language–style programming language called "Speek". Implements a complete compilation pipeline — tokenization, parsing, AST construction, and execution — supporting variables, arithmetic, conditionals, loops, and output.',
     githubUrl: 'https://github.com/jatavajay',
-    liveUrl: 'https://logic-evaluator-1.onrender.com/',
-    tech: ['HTML', 'CSS', 'JavaScript', 'Python'],
+    liveUrl: '#',
+    tech: ['Java', 'OOP', 'Lexical Analysis', 'Parsing', 'Abstract Syntax Trees'],
     metrics: [
-      { label: 'OPERATORS', value: 'AND / OR / NOT / XOR' },
-      { label: 'OUTPUT', value: 'Truth Tables' },
-      { label: 'DEPLOYED', value: 'Render' },
+      { label: 'PIPELINE', value: 'Tokenize → AST → Execute' },
+      { label: 'LANGUAGE', value: 'Java' },
+      { label: 'TYPE', value: 'Interpreter' },
     ],
   },
   {
     number: '05',
-    title: 'Matrix Operations',
+    title: 'Logic Evaluator',
+    category: 'TOOL / DISCRETE MATHEMATICS',
+    description:
+      'An interactive online tool for evaluating logical expressions with support for AND, OR, NOT, and XOR operators. Users input boolean formulas and get real-time evaluation results.',
+    githubUrl: 'https://github.com/jatavajay',
+    liveUrl: 'https://logic-evaluator-1.onrender.com/',
+    tech: ['Python', 'Flask', 'HTML', 'CSS'],
+    metrics: [
+      { label: 'OPERATORS', value: 'AND / OR / NOT / XOR' },
+      { label: 'OUTPUT', value: 'Real-Time Results' },
+      { label: 'DEPLOYED', value: 'Render' },
+    ],
+  },
+  {
+    number: '06',
+    title: 'Matrix Factorization & Analysis',
     category: 'TOOL / LINEAR ALGEBRA',
     description:
-      'An interactive matrix calculator that performs addition, multiplication, transpose, and determinant calculation. Built as a pure frontend utility with real-time computation and clean visual output.',
+      'Developed matrix factorization algorithms with systematic validation and reconstruction checks. Emphasises numerical accuracy, correctness, and efficient handling of decomposition operations.',
     githubUrl: 'https://github.com/jatavajay',
     liveUrl: '#',
-    tech: ['HTML', 'CSS', 'JavaScript'],
+    tech: ['Python', 'NumPy', 'Linear Algebra', 'Matrix Decomposition'],
     metrics: [
-      { label: 'OPERATIONS', value: 'Add / Multiply / Det' },
-      { label: 'INTERFACE', value: 'Real-Time Compute' },
-      { label: 'TYPE', value: 'Pure Frontend' },
+      { label: 'OPERATIONS', value: 'Factorization & Validation' },
+      { label: 'LIBRARY', value: 'NumPy' },
+      { label: 'TYPE', value: 'Numerical Computing' },
     ],
   },
 ];

@@ -13,10 +13,17 @@ interface RouteStop {
 const journey: RouteStop[] = [
   {
     id: '01',
-    year: '2022 - PRESENT',
+    year: '2022 - MAY 2027',
     title: 'B.TECH IN COMPUTER SCIENCE',
-    organization: 'SITARE UNIVERSITY',
-    description: 'Building a strong foundation in full-stack development, algorithms, and software engineering. Consistently shipping real-world projects across web and backend domains.',
+    organization: 'SITARE UNIVERSITY WITH SRMU, LUCKNOW',
+    description: 'Building a strong foundation in full-stack development, algorithms, and software engineering. Relevant coursework: DSA, AI/ML, DBMS, OOP, Python, Java.',
+  },
+  {
+    id: '02',
+    year: 'OCT 2024 - PRESENT',
+    title: '100% B.TECH CS SCHOLARSHIP',
+    organization: 'SITARE FOUNDATION',
+    description: 'Awarded a full merit-based scholarship covering 100% of B.Tech Computer Science tuition — recognising academic potential and commitment to technology.',
   },
   {
     id: '02',
