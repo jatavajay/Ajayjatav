@@ -46,9 +46,9 @@ const bentoCategories = [
   {
     title: 'DEPLOYMENT & CLOUD',
     badge: 'SHIPPED TO PRODUCTION',
-    items: ['Vercel', 'Render', 'Railway', 'PythonAnywhere', 'Neon', 'Supabase'],
+    items: ['Vercel', 'Render', 'Railway', 'PythonAnywhere', 'Neon', 'Supabase', 'Netlify'],
     description: 'All projects deployed and live. Experience across static hosting, backend services, managed Postgres (Neon, Supabase), and Python-specific platforms.',
-    stat: '6 PLATFORMS',
+    stat: '7 PLATFORMS',
     colSpan: 'lg:col-span-6',
   },
 ];

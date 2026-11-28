@@ -91,17 +91,17 @@ const projects: Project[] = [
   },
   {
     number: '06',
-    title: 'Matrix Factorization & Analysis',
-    category: 'TOOL / LINEAR ALGEBRA',
+    title: 'Plant Disease Domain Gap Analysis',
+    category: 'DEEP LEARNING / COMPUTER VISION',
     description:
-      'Developed matrix factorization algorithms with systematic validation and reconstruction checks. Emphasises numerical accuracy, correctness, and efficient handling of decomposition operations.',
+      'Contributed to a research project analyzing domain shift in plant disease classification across PlantVillage (lab) and PlantDoc (real-world) datasets. Handled dataset curation, 8-class cross-domain alignment, and field-oriented data augmentation using color jitter, blur, and cutouts to improve model robustness.',
     githubUrl: 'https://github.com/jatavajay',
     liveUrl: '#',
-    tech: ['Python', 'NumPy', 'Linear Algebra', 'Matrix Decomposition'],
+    tech: ['Python', 'PyTorch', 'ResNet-50', 'Vision Transformer (ViT)', 'Computer Vision', 'Data Augmentation'],
     metrics: [
-      { label: 'OPERATIONS', value: 'Factorization & Validation' },
-      { label: 'LIBRARY', value: 'NumPy' },
-      { label: 'TYPE', value: 'Numerical Computing' },
+      { label: 'MODELS', value: 'ResNet-50 & ViT' },
+      { label: 'DATASET', value: 'PlantVillage + PlantDoc' },
+      { label: 'TYPE', value: 'Research / Deep Learning' },
     ],
   },
 ];
