@@ -1,7 +1,41 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 import type { Variants } from 'framer-motion';
 import aboutImg from '../assets/about.png';
+
+interface LeetCodeStats {
+  totalSolved: number;
+  easySolved: number;
+  mediumSolved: number;
+  hardSolved: number;
+  ranking: number;
+}
+
+function useLeetCodeStats() {
+  const [stats, setStats] = useState<LeetCodeStats | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetch('https://leetcode-api-faisalshohag.vercel.app/AjayJatav')
+      .then((r) => r.json())
+      .then((data) => {
+        setStats({
+          totalSolved: data.totalSolved,
+          easySolved: data.easySolved,
+          mediumSolved: data.mediumSolved,
+          hardSolved: data.hardSolved,
+          ranking: data.ranking,
+        });
+      })
+      .catch(() => {
+        // fallback to last known values if API is down
+        setStats({ totalSolved: 214, easySolved: 135, mediumSolved: 74, hardSolved: 5, ranking: 818192 });
+      })
+      .finally(() => setLoading(false));
+  }, []);
+
+  return { stats, loading };
+}
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -28,6 +62,7 @@ const fadeUpVariants: Variants = {
 };
 
 export const AboutSection: React.FC = () => {
+  const { stats, loading } = useLeetCodeStats();
   const cardRef = useRef<HTMLDivElement>(null);
   const [isCardHovered, setIsCardHovered] = useState(false);
 
@@ -161,7 +196,7 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#D4AF37] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  214+
+                  {loading ? '...' : `${stats!.totalSolved}+`}
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
                   LeetCode Solved
@@ -235,7 +270,7 @@ export const AboutSection: React.FC = () => {
                     className="text-3xl font-light text-[#D4AF37] tracking-tight leading-none"
                     style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                   >
-                    214
+                    {loading ? '...' : stats!.totalSolved}
                   </span>
                   <span className="text-[9px] font-mono tracking-[0.15em] uppercase text-[#A8988B] mt-1 text-center">
                     Total Solved
@@ -248,13 +283,16 @@ export const AboutSection: React.FC = () => {
                       className="text-xl font-light text-[#22C55E] tracking-tight leading-none"
                       style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                     >
-                      135
+                      {loading ? '...' : stats!.easySolved}
                     </span>
                     <span className="text-[9px] font-mono tracking-[0.1em] uppercase text-[#A8988B] mt-1">
                       Easy
                     </span>
                     <div className="mt-2 h-[2px] rounded-full bg-[#8C6D4F]/20">
-                      <div className="h-full rounded-full bg-[#22C55E]/70" style={{ width: '63%' }} />
+                      <div
+                        className="h-full rounded-full bg-[#22C55E]/70 transition-all duration-700"
+                        style={{ width: loading ? '0%' : `${Math.round((stats!.easySolved / stats!.totalSolved) * 100)}%` }}
+                      />
                     </div>
                   </div>
                   {/* Medium */}
@@ -263,13 +301,16 @@ export const AboutSection: React.FC = () => {
                       className="text-xl font-light text-[#F59E0B] tracking-tight leading-none"
                       style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                     >
-                      74
+                      {loading ? '...' : stats!.mediumSolved}
                     </span>
                     <span className="text-[9px] font-mono tracking-[0.1em] uppercase text-[#A8988B] mt-1">
                       Medium
                     </span>
                     <div className="mt-2 h-[2px] rounded-full bg-[#8C6D4F]/20">
-                      <div className="h-full rounded-full bg-[#F59E0B]/70" style={{ width: '35%' }} />
+                      <div
+                        className="h-full rounded-full bg-[#F59E0B]/70 transition-all duration-700"
+                        style={{ width: loading ? '0%' : `${Math.round((stats!.mediumSolved / stats!.totalSolved) * 100)}%` }}
+                      />
                     </div>
                   </div>
                   {/* Hard */}
@@ -278,13 +319,16 @@ export const AboutSection: React.FC = () => {
                       className="text-xl font-light text-[#EF4444] tracking-tight leading-none"
                       style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                     >
-                      5
+                      {loading ? '...' : stats!.hardSolved}
                     </span>
                     <span className="text-[9px] font-mono tracking-[0.1em] uppercase text-[#A8988B] mt-1">
                       Hard
                     </span>
                     <div className="mt-2 h-[2px] rounded-full bg-[#8C6D4F]/20">
-                      <div className="h-full rounded-full bg-[#EF4444]/70" style={{ width: '2%' }} />
+                      <div
+                        className="h-full rounded-full bg-[#EF4444]/70 transition-all duration-700"
+                        style={{ width: loading ? '0%' : `${Math.round((stats!.hardSolved / stats!.totalSolved) * 100)}%` }}
+                      />
                     </div>
                   </div>
                 </div>
