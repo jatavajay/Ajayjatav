@@ -148,7 +148,7 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  5+
+                  6+
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
                   Projects Built
@@ -161,10 +161,10 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#D4AF37] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  5
+                  214+
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  Certifications
+                  LeetCode Solved
                 </span>
               </div>
 
@@ -174,10 +174,10 @@ export const AboutSection: React.FC = () => {
                   className="text-3xl sm:text-4xl font-light text-[#F4EBE2] tracking-tight"
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
                 >
-                  4
+                  5
                 </span>
                 <span className="text-[10px] font-medium tracking-[0.22em] uppercase text-[#A8988B] mt-0.5">
-                  Languages
+                  Certifications
                 </span>
               </div>
 
@@ -194,8 +194,105 @@ export const AboutSection: React.FC = () => {
                 </span>
               </div>
             </motion.div>
-          </motion.div>
 
+            {/* LeetCode Stats Card */}
+            <motion.a
+              href="https://leetcode.com/u/AjayJatav/"
+              target="_blank"
+              rel="noopener noreferrer"
+              variants={fadeUpVariants}
+              whileHover={{ y: -3, transition: { duration: 0.2 } }}
+              className="mt-6 w-full relative p-5 rounded-sm border border-[#8C6D4F]/35 bg-[#100D0B]/85 hover:border-[#D4AF37]/70 hover:shadow-[0_8px_30px_rgba(212,175,55,0.1)] transition-all duration-500 group cursor-pointer block"
+            >
+              {/* top gold line */}
+              <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#D4AF37]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              {/* corner pins */}
+              <div className="absolute top-0 left-0 w-3 h-3 border-t border-l border-[#D4AF37]/40 group-hover:border-[#D4AF37] transition-colors duration-300" />
+              <div className="absolute bottom-0 right-0 w-3 h-3 border-b border-r border-[#D4AF37]/40 group-hover:border-[#D4AF37] transition-colors duration-300" />
+
+              <div className="flex items-center justify-between mb-4">
+                <div className="flex items-center space-x-2">
+                  <span className="text-lg">⚡</span>
+                  <span
+                    className="text-[11px] font-medium tracking-[0.28em] uppercase text-[#D4AF37]"
+                    style={{ fontFamily: "'Montserrat', sans-serif" }}
+                  >
+                    LEETCODE / AJAYJATAV
+                  </span>
+                </div>
+                <span
+                  className="text-[9.5px] font-mono tracking-[0.2em] text-[#8C6D4F] group-hover:text-[#D4AF37] transition-colors"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  VIEW PROFILE ↗
+                </span>
+              </div>
+
+              {/* Total + breakdown */}
+              <div className="grid grid-cols-4 gap-3">
+                <div className="col-span-1 flex flex-col items-center justify-center p-3 rounded-sm bg-[#17130F] border border-[#8C6D4F]/25">
+                  <span
+                    className="text-3xl font-light text-[#D4AF37] tracking-tight leading-none"
+                    style={{ fontFamily: "'Bebas Neue', sans-serif" }}
+                  >
+                    214
+                  </span>
+                  <span className="text-[9px] font-mono tracking-[0.15em] uppercase text-[#A8988B] mt-1 text-center">
+                    Total Solved
+                  </span>
+                </div>
+                <div className="col-span-3 grid grid-cols-3 gap-2">
+                  {/* Easy */}
+                  <div className="flex flex-col p-2.5 rounded-sm bg-[#17130F] border border-[#22C55E]/20 group-hover:border-[#22C55E]/40 transition-colors">
+                    <span
+                      className="text-xl font-light text-[#22C55E] tracking-tight leading-none"
+                      style={{ fontFamily: "'Bebas Neue', sans-serif" }}
+                    >
+                      135
+                    </span>
+                    <span className="text-[9px] font-mono tracking-[0.1em] uppercase text-[#A8988B] mt-1">
+                      Easy
+                    </span>
+                    <div className="mt-2 h-[2px] rounded-full bg-[#8C6D4F]/20">
+                      <div className="h-full rounded-full bg-[#22C55E]/70" style={{ width: '63%' }} />
+                    </div>
+                  </div>
+                  {/* Medium */}
+                  <div className="flex flex-col p-2.5 rounded-sm bg-[#17130F] border border-[#F59E0B]/20 group-hover:border-[#F59E0B]/40 transition-colors">
+                    <span
+                      className="text-xl font-light text-[#F59E0B] tracking-tight leading-none"
+                      style={{ fontFamily: "'Bebas Neue', sans-serif" }}
+                    >
+                      74
+                    </span>
+                    <span className="text-[9px] font-mono tracking-[0.1em] uppercase text-[#A8988B] mt-1">
+                      Medium
+                    </span>
+                    <div className="mt-2 h-[2px] rounded-full bg-[#8C6D4F]/20">
+                      <div className="h-full rounded-full bg-[#F59E0B]/70" style={{ width: '35%' }} />
+                    </div>
+                  </div>
+                  {/* Hard */}
+                  <div className="flex flex-col p-2.5 rounded-sm bg-[#17130F] border border-[#EF4444]/20 group-hover:border-[#EF4444]/40 transition-colors">
+                    <span
+                      className="text-xl font-light text-[#EF4444] tracking-tight leading-none"
+                      style={{ fontFamily: "'Bebas Neue', sans-serif" }}
+                    >
+                      5
+                    </span>
+                    <span className="text-[9px] font-mono tracking-[0.1em] uppercase text-[#A8988B] mt-1">
+                      Hard
+                    </span>
+                    <div className="mt-2 h-[2px] rounded-full bg-[#8C6D4F]/20">
+                      <div className="h-full rounded-full bg-[#EF4444]/70" style={{ width: '2%' }} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </motion.a>
+
+          </motion.div>
+          
           {/* ================= RIGHT PORTRAIT FRAME (PERFECT LOCKED GEOMETRY) ================= */}
           <div className="lg:col-span-5 flex items-center justify-center relative perspective-[1400px]">
             
